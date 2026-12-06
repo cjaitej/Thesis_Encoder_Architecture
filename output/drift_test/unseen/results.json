@@ -1,0 +1,446 @@
+{
+ "split": "unseen",
+ "sequences_used": [
+  "a006_2",
+  "a019_3",
+  "a024_1",
+  "a024_3",
+  "a029_1",
+  "a029_2",
+  "a032_1",
+  "a032_3",
+  "a042_2",
+  "a049_1",
+  "a049_2",
+  "a049_3",
+  "a050_1",
+  "a050_3",
+  "a051_1",
+  "a051_2",
+  "a051_3",
+  "a052_2",
+  "a053_1",
+  "a053_2",
+  "a053_3",
+  "a054_1",
+  "a054_2",
+  "a054_3",
+  "a055_2",
+  "a055_3",
+  "a057_1",
+  "a057_2",
+  "a057_3",
+  "a058_1",
+  "a058_2",
+  "a058_3"
+ ],
+ "sequences_skipped": [],
+ "n_sequences": 32,
+ "duration_min": {
+  "mean": 9.51427083378412,
+  "min": 5.699999999994817,
+  "max": 15.073250003070825
+ },
+ "models": [
+  {
+   "label": "LightTCN-1D",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_lighttcn/checkpoints/lighttcn_checkpoint_42.pt",
+   "params": 79628
+  },
+  {
+   "label": "LightTCN-1D + RF",
+   "rf": "shared",
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_lighttcn/checkpoints/lighttcn_checkpoint_42.pt",
+   "params": 79628
+  },
+  {
+   "label": "TinyCNN-1D",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_tinycnn/checkpoints/tinycnn_checkpoint_83.pt",
+   "params": 116146
+  },
+  {
+   "label": "TinyCNN-1D + RF",
+   "rf": "shared",
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_tinycnn/checkpoints/tinycnn_checkpoint_83.pt",
+   "params": 116146
+  },
+  {
+   "label": "LLIO-Net",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_llio128/checkpoints/checkpoint_99.pt",
+   "params": 489570
+  },
+  {
+   "label": "LLIO-Net + RF",
+   "rf": "shared",
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_llio128/checkpoints/checkpoint_99.pt",
+   "params": 489570
+  },
+  {
+   "label": "ResidualNav-Backbone",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/yolo26_eff_adam_v1/checkpoints/checkpoint_59.pt",
+   "params": 598530
+  },
+  {
+   "label": "ResidualNav-Backbone + RF",
+   "rf": "own",
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/yolo26_eff_adam_v1/checkpoints/checkpoint_59.pt",
+   "params": 598530
+  },
+  {
+   "label": "ShuffleNetV2-1D",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_shufflenetv2/checkpoints/shufflenet_checkpoint_63.pt",
+   "params": 854618
+  },
+  {
+   "label": "ShuffleNetV2-1D + RF",
+   "rf": "shared",
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_shufflenetv2/checkpoints/shufflenet_checkpoint_63.pt",
+   "params": 854618
+  },
+  {
+   "label": "MobileNetV2-1D",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_mobilenetv2_e100/checkpoints/checkpoint_48.pt",
+   "params": 2642562
+  },
+  {
+   "label": "MobileNetV2-1D + RF",
+   "rf": "shared",
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_mobilenetv2_e100/checkpoints/checkpoint_48.pt",
+   "params": 2642562
+  },
+  {
+   "label": "RoNIN-ResNet",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/ronin_resnet/checkpoint_gsn_latest.pt",
+   "params": 4634882
+  }
+ ],
+ "rf": {
+  "own": {
+   "path": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/stage2_models_yolo26_eff/A_rf_corrector.joblib",
+   "alpha": 1.25,
+   "clip": 0.25
+  },
+  "shared": {
+   "path": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/rf_yolo26/rf_corrector.joblib",
+   "alpha": 1.0,
+   "clip": 0.75
+  }
+ },
+ "ate": {
+  "LightTCN-1D": 8.650278317765578,
+  "LightTCN-1D + RF": 8.643471204554322,
+  "TinyCNN-1D": 6.532127297732506,
+  "TinyCNN-1D + RF": 6.439093099732348,
+  "LLIO-Net": 7.028542055981226,
+  "LLIO-Net + RF": 6.539720454041952,
+  "ResidualNav-Backbone": 5.897744155027352,
+  "ResidualNav-Backbone + RF": 5.904611603481769,
+  "ShuffleNetV2-1D": 5.780530313704027,
+  "ShuffleNetV2-1D + RF": 5.952245159990678,
+  "MobileNetV2-1D": 5.527412176177766,
+  "MobileNetV2-1D + RF": 5.269864558829133,
+  "RoNIN-ResNet": 5.140011980753842
+ },
+ "rte_1min": {
+  "LightTCN-1D": 4.992539917886072,
+  "LightTCN-1D + RF": 4.775978515086857,
+  "TinyCNN-1D": 5.016165734342378,
+  "TinyCNN-1D + RF": 4.5282500158725885,
+  "LLIO-Net": 5.6776745158030275,
+  "LLIO-Net + RF": 5.24207345541157,
+  "ResidualNav-Backbone": 4.936844566024504,
+  "ResidualNav-Backbone + RF": 4.731290787005028,
+  "ShuffleNetV2-1D": 4.604612724331084,
+  "ShuffleNetV2-1D + RF": 4.105679792041068,
+  "MobileNetV2-1D": 4.553028146521923,
+  "MobileNetV2-1D + RF": 4.081122569050475,
+  "RoNIN-ResNet": 4.376953304132307
+ },
+ "rte_long": {
+  "LightTCN-1D": {
+   "2min": 5.941044564088942,
+   "5min": 9.360875313930062
+  },
+  "LightTCN-1D + RF": {
+   "2min": 5.8526275428745995,
+   "5min": 9.327443722941808
+  },
+  "TinyCNN-1D": {
+   "2min": 5.471637224757817,
+   "5min": 7.466446569992565
+  },
+  "TinyCNN-1D + RF": {
+   "2min": 5.131374045173963,
+   "5min": 7.171475881617697
+  },
+  "LLIO-Net": {
+   "2min": 6.065083540765611,
+   "5min": 8.007465547099626
+  },
+  "LLIO-Net + RF": {
+   "2min": 5.75818082291557,
+   "5min": 7.627046628161413
+  },
+  "ResidualNav-Backbone": {
+   "2min": 5.249670876478682,
+   "5min": 6.806833347272647
+  },
+  "ResidualNav-Backbone + RF": {
+   "2min": 5.1609645729370985,
+   "5min": 6.648563710382059
+  },
+  "ShuffleNetV2-1D": {
+   "2min": 5.031622437819221,
+   "5min": 6.867138592295413
+  },
+  "ShuffleNetV2-1D + RF": {
+   "2min": 4.744619760206434,
+   "5min": 6.801644958163262
+  },
+  "MobileNetV2-1D": {
+   "2min": 4.917858514806307,
+   "5min": 6.6962206430270745
+  },
+  "MobileNetV2-1D + RF": {
+   "2min": 4.578929720306872,
+   "5min": 6.304818234547525
+  },
+  "RoNIN-ResNet": {
+   "2min": 4.677453817586102,
+   "5min": 5.80899405804446
+  }
+ },
+ "e_at": {
+  "LightTCN-1D": {
+   "60s": 5.502948574095445,
+   "120s": 6.319109013597512,
+   "300s": 12.623310686188233
+  },
+  "LightTCN-1D + RF": {
+   "60s": 5.461304211432504,
+   "120s": 6.195056572977728,
+   "300s": 12.327186876786008
+  },
+  "TinyCNN-1D": {
+   "60s": 5.501511900262873,
+   "120s": 5.267209451078628,
+   "300s": 9.017719430299639
+  },
+  "TinyCNN-1D + RF": {
+   "60s": 4.545381284272523,
+   "120s": 4.96266637785401,
+   "300s": 9.152544341396599
+  },
+  "LLIO-Net": {
+   "60s": 7.068102515935063,
+   "120s": 6.258937970753853,
+   "300s": 9.714209680433928
+  },
+  "LLIO-Net + RF": {
+   "60s": 6.055922932862144,
+   "120s": 5.765096749668583,
+   "300s": 8.971713948734255
+  },
+  "ResidualNav-Backbone": {
+   "60s": 5.540499155344655,
+   "120s": 4.9421948311254535,
+   "300s": 7.550565488218474
+  },
+  "ResidualNav-Backbone + RF": {
+   "60s": 4.875128247875774,
+   "120s": 4.69016965380122,
+   "300s": 7.552201991549466
+  },
+  "ShuffleNetV2-1D": {
+   "60s": 4.82193125235062,
+   "120s": 4.606805664809388,
+   "300s": 7.87546387272785
+  },
+  "ShuffleNetV2-1D + RF": {
+   "60s": 3.8647576822420007,
+   "120s": 4.389212323254347,
+   "300s": 7.88437223284623
+  },
+  "MobileNetV2-1D": {
+   "60s": 4.484483253274865,
+   "120s": 4.4823586958245265,
+   "300s": 7.3389812980428335
+  },
+  "MobileNetV2-1D + RF": {
+   "60s": 3.662200305103952,
+   "120s": 4.287279199276074,
+   "300s": 6.964853015826194
+  },
+  "RoNIN-ResNet": {
+   "60s": 4.905674531923493,
+   "120s": 4.076974176181162,
+   "300s": 6.425210231476827
+  }
+ },
+ "pct_at": {
+  "LightTCN-1D": {
+   "60s": 12.378014439458402,
+   "120s": 6.632350977920337,
+   "300s": 5.032133505663721
+  },
+  "LightTCN-1D + RF": {
+   "60s": 12.32849032949284,
+   "120s": 6.562931913479394,
+   "300s": 4.886826730859433
+  },
+  "TinyCNN-1D": {
+   "60s": 12.138929867608613,
+   "120s": 5.412578843202701,
+   "300s": 3.60914542123511
+  },
+  "TinyCNN-1D + RF": {
+   "60s": 10.132629006836098,
+   "120s": 5.137166126310284,
+   "300s": 3.7057671252922155
+  },
+  "LLIO-Net": {
+   "60s": 15.766432566580416,
+   "120s": 6.4784503236366415,
+   "300s": 3.8943476930566714
+  },
+  "LLIO-Net + RF": {
+   "60s": 13.622336837310701,
+   "120s": 6.028805579842615,
+   "300s": 3.611325948833357
+  },
+  "ResidualNav-Backbone": {
+   "60s": 12.193236522669201,
+   "120s": 5.065730523487577,
+   "300s": 3.1097459515460364
+  },
+  "ResidualNav-Backbone + RF": {
+   "60s": 10.658154523634611,
+   "120s": 4.7885054493765535,
+   "300s": 3.1373278706368244
+  },
+  "ShuffleNetV2-1D": {
+   "60s": 10.5411928503313,
+   "120s": 4.746395883760297,
+   "300s": 3.250716831088569
+  },
+  "ShuffleNetV2-1D + RF": {
+   "60s": 8.43443255281668,
+   "120s": 4.509211700481789,
+   "300s": 3.258963755236265
+  },
+  "MobileNetV2-1D": {
+   "60s": 9.856831904170496,
+   "120s": 4.621745442852967,
+   "300s": 2.9420693761715455
+  },
+  "MobileNetV2-1D + RF": {
+   "60s": 8.070722030873496,
+   "120s": 4.432055013075712,
+   "300s": 2.837859273661527
+  },
+  "RoNIN-ResNet": {
+   "60s": 10.60915109270546,
+   "120s": 4.1722644902204955,
+   "300s": 2.674564279812163
+  }
+ },
+ "drift_rate_m_per_min": {
+  "LightTCN-1D": 2.24283372274398,
+  "LightTCN-1D + RF": 2.2414113881028235,
+  "TinyCNN-1D": 1.6390597614795448,
+  "TinyCNN-1D + RF": 1.624465936490046,
+  "LLIO-Net": 1.7569249980526604,
+  "LLIO-Net + RF": 1.6562379090238095,
+  "ResidualNav-Backbone": 1.4167929010719629,
+  "ResidualNav-Backbone + RF": 1.4185174770307127,
+  "ShuffleNetV2-1D": 1.4400892802683618,
+  "ShuffleNetV2-1D + RF": 1.4775525791106252,
+  "MobileNetV2-1D": 1.4032995355536957,
+  "MobileNetV2-1D + RF": 1.3404099502174955,
+  "RoNIN-ResNet": 1.2451677338800686
+ },
+ "wilcoxon_p": {
+  "LightTCN-1D": {
+   "ate": 7.71600753068924e-06,
+   "rte_1min": 0.32171454932540655,
+   "drift_rate": 6.794929504394531e-06
+  },
+  "LightTCN-1D + RF": {
+   "ate": 1.802295446395874e-05,
+   "rte_1min": 0.91921989293769,
+   "drift_rate": 1.802295446395874e-05
+  },
+  "TinyCNN-1D": {
+   "ate": 0.18378333235159516,
+   "rte_1min": 0.11064805556088686,
+   "drift_rate": 0.13363895611837506
+  },
+  "TinyCNN-1D + RF": {
+   "ate": 0.1437781504355371,
+   "rte_1min": 0.022786711808294058,
+   "drift_rate": 0.11064805556088686
+  },
+  "LLIO-Net": {
+   "ate": 0.016532947774976492,
+   "rte_1min": 0.00021386053413152695,
+   "drift_rate": 0.01323032844811678
+  },
+  "LLIO-Net + RF": {
+   "ate": 0.09081820072606206,
+   "rte_1min": 0.02941882098093629,
+   "drift_rate": 0.062217178754508495
+  },
+  "ResidualNav-Backbone": {
+   "ate": 0.9338707919232547,
+   "rte_1min": 0.010509172920137644,
+   "drift_rate": 0.9632332162000239
+  },
+  "ShuffleNetV2-1D": {
+   "ate": 0.7468255525454879,
+   "rte_1min": 0.12404650263488293,
+   "drift_rate": 0.35953784734010696
+  },
+  "ShuffleNetV2-1D + RF": {
+   "ate": 0.7328818910755217,
+   "rte_1min": 1.1059455573558807e-06,
+   "drift_rate": 0.3896126742474735
+  },
+  "MobileNetV2-1D": {
+   "ate": 0.2099543111398816,
+   "rte_1min": 0.045395012479275465,
+   "drift_rate": 0.7052542311139405
+  },
+  "MobileNetV2-1D + RF": {
+   "ate": 0.05696781584993005,
+   "rte_1min": 1.7276033759117126e-07,
+   "drift_rate": 0.269905602093786
+  },
+  "RoNIN-ResNet": {
+   "ate": 0.0017936383374035358,
+   "rte_1min": 0.006084855645895004,
+   "drift_rate": 0.011802620720118284
+  }
+ },
+ "self_check_max_abs_diff": {
+  "LightTCN-1D": 4.847327037538207e-07,
+  "LightTCN-1D + RF": 3.4875827157332395e-06,
+  "TinyCNN-1D": 3.4791896315056192e-06,
+  "TinyCNN-1D + RF": 1.3057283092088312e-05,
+  "LLIO-Net": 3.4333553380783144e-05,
+  "LLIO-Net + RF": 0.00017107491188816937,
+  "ResidualNav-Backbone": 0.0002568200466708248,
+  "ResidualNav-Backbone + RF": 0.8471024449688276,
+  "ShuffleNetV2-1D": 4.705468111154687e-06,
+  "ShuffleNetV2-1D + RF": 2.526156177307115e-05,
+  "MobileNetV2-1D": 0.0008229228219880369,
+  "MobileNetV2-1D + RF": 0.0009260069643159952,
+  "RoNIN-ResNet": 3.666378422328975e-05
+ }
+}

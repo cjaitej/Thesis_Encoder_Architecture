@@ -1,0 +1,149 @@
+/home/user/anaconda3/envs/ronin/lib/python3.9/site-packages/sklearn/base.py:348: InconsistentVersionWarning: Trying to unpickle estimator DecisionTreeRegressor from version 1.8.0 when using version 1.3.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/user/anaconda3/envs/ronin/lib/python3.9/site-packages/sklearn/base.py:348: InconsistentVersionWarning: Trying to unpickle estimator RandomForestRegressor from version 1.8.0 when using version 1.3.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/user/anaconda3/envs/ronin/lib/python3.9/site-packages/torch/nn/utils/weight_norm.py:30: UserWarning: torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.
+  warnings.warn("torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.")
+model                      params  checkpoint
+LightTCN-1D                79,628  /mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_lighttcn/checkpoints/lighttcn_checkpoint_42.pt (epoch 42)
+TinyCNN-1D                116,146  /mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_tinycnn/checkpoints/tinycnn_checkpoint_83.pt (epoch 83)
+LLIO-Net                  489,570  /mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_llio128/checkpoints/checkpoint_99.pt (epoch 99)
+ResidualNav-Backbone      598,530  /mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/yolo26_eff_adam_v1/checkpoints/checkpoint_59.pt (epoch 59)
+ShuffleNetV2-1D           854,618  /mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_shufflenetv2/checkpoints/shufflenet_checkpoint_63.pt (epoch 63)
+MobileNetV2-1D          2,642,562  /mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_mobilenetv2_e100/checkpoints/checkpoint_48.pt (epoch 48)
+RoNIN-ResNet            4,634,882  /mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/ronin_resnet/checkpoint_gsn_latest.pt (epoch 100)
+RF (own   ) /mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/stage2_models_yolo26_eff/A_rf_corrector.joblib  [RandomForest(n_estimators=400, max_depth=12, min_samples_leaf=1, max_features=sqrt)]  alpha=1.25 clip=0.25
+RF (shared) /mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/rf_yolo26/rf_corrector.joblib  [sklearn RandomForestRegressor, 400 trees]  alpha=1.0 clip=0.75
+a001_2: device: asus7, ori_error (game_rv): 8.617
+done a001_2
+a003_3: device: samsung1, ori_error (game_rv): 1.669
+done a003_3
+a004_3: device: asus3, ori_error (game_rv): 14.735
+done a004_3
+a005_3: device: samsung1, ori_error (game_rv): 1.271
+done a005_3
+a009_1: device: asus4, ori_error (game_rv): 2.222
+done a009_1
+a010_2: device: samsung1, ori_error (game_rv): 17.991
+done a010_2
+a011_2: device: samsung1, ori_error (game_rv): 30.493
+done a011_2
+a012_2: device: samsung1, ori_error (game_rv): 4.979
+done a012_2
+a013_2: device: asus4, ori_error (game_rv): 5.244
+done a013_2
+a014_2: device: asus4, ori_error (game_rv): 7.929
+done a014_2
+a016_1: device: asus4, ori_error (game_rv): 5.513
+done a016_1
+a017_2: device: samsung1, ori_error (game_rv): 4.091
+done a017_2
+a020_2: device: asus3, ori_error (game_rv): 3.441
+done a020_2
+a021_2: device: samsung1, ori_error (game_rv): 6.462
+done a021_2
+a022_2: device: asus5, ori_error (game_rv): 3.583
+done a022_2
+a023_1: device: asus5, ori_error (game_rv): 7.791
+done a023_1
+a025_2: device: samsung1, ori_error (game_rv): 2.222
+done a025_2
+a026_2: device: asus4, ori_error (game_rv): 8.912
+done a026_2
+a027_2: device: samsung1, ori_error (game_rv): 11.382
+done a027_2
+a030_3: device: samsung1, ori_error (game_rv): 5.627
+done a030_3
+a031_2: device: samsung1, ori_error (game_rv): 4.495
+done a031_2
+a033_2: device: samsung1, ori_error (game_rv): 1.657
+done a033_2
+a035_3: device: samsung1, ori_error (game_rv): 8.565
+done a035_3
+a036_2: device: asus4, ori_error (game_rv): 16.805
+done a036_2
+a037_1: device: asus4, ori_error (game_rv): 4.859
+done a037_1
+a038_2: device: samsung1, ori_error (game_rv): 5.030
+done a038_2
+a044_2: device: samsung1, ori_error (game_rv): 2.577
+done a044_2
+a046_2: device: samsung1, ori_error (game_rv): 12.161
+done a046_2
+a047_2: device: asus4, ori_error (game_rv): 16.972
+done a047_2
+a000_7: device: asus4, ori_error (game_rv): 8.354
+done a000_7
+a000_11: device: asus6, ori_error (game_rv): 16.363
+done a000_11
+a059_2: device: asus4, ori_error (game_rv): 7.410
+done a059_2
+
+32 sequences used, 0 skipped | 354584 windows per shift | mean true speed 0.750 m/s | split: seen
+
+Test A: window content shifted by 8..192 samples -> mean |change in predicted velocity|
+  variant                    mean m/s   median      p90  % speed
+  LightTCN-1D                  0.1234   0.0955   0.2707    16.5%
+  LightTCN-1D + RF             0.1186   0.0900   0.2632    15.8%
+  TinyCNN-1D                   0.1159   0.0909   0.2552    15.5%
+  TinyCNN-1D + RF              0.1053   0.0808   0.2346    14.0%
+  LLIO-Net                     0.0950   0.0717   0.2024    12.7%
+  LLIO-Net + RF                0.0851   0.0634   0.1823    11.3%
+  ResidualNav-Backbone         0.1096   0.0781   0.2435    14.6%
+  ResidualNav-Backbone + RF    0.0995   0.0689   0.2241    13.3%
+  ShuffleNetV2-1D              0.1139   0.0813   0.2528    15.2%
+  ShuffleNetV2-1D + RF         0.1053   0.0730   0.2364    14.0%
+  MobileNetV2-1D               0.1113   0.0822   0.2459    14.8%
+  MobileNetV2-1D + RF          0.1026   0.0740   0.2290    13.7%
+  RoNIN-ResNet                 0.1095   0.0765   0.2388    14.6%
+
+  paired Wilcoxon of per-sequence mean change, ResidualNav-Backbone + RF vs each variant (32 sequences; p > 0.05 => no detectable difference):
+    vs LightTCN-1D               p = 0.000
+    vs LightTCN-1D + RF          p = 0.000
+    vs TinyCNN-1D                p = 0.000
+    vs TinyCNN-1D + RF           p = 0.025
+    vs LLIO-Net                  p = 0.340
+    vs LLIO-Net + RF             p = 0.001
+    vs ResidualNav-Backbone      p = 0.000
+    vs ShuffleNetV2-1D           p = 0.000
+    vs ShuffleNetV2-1D + RF      p = 0.000
+    vs MobileNetV2-1D            p = 0.000
+    vs MobileNetV2-1D + RF       p = 0.032
+    vs RoNIN-ResNet              p = 0.000
+
+Test B: windows `lag` apart along the real walk -> drift / excess over true change (m/s)
+  variant                               50 ms            100 ms            200 ms
+  true velocity change                 0.0116            0.0225            0.0420
+  LightTCN-1D                 0.0453 / 0.0445   0.0723 / 0.0700   0.1087 / 0.1023
+  LightTCN-1D + RF            0.0398 / 0.0389   0.0674 / 0.0651   0.1052 / 0.0990
+  TinyCNN-1D                  0.0658 / 0.0654   0.0769 / 0.0750   0.0991 / 0.0928
+  TinyCNN-1D + RF             0.0474 / 0.0467   0.0650 / 0.0628   0.0893 / 0.0826
+  LLIO-Net                    0.0692 / 0.0688   0.0938 / 0.0924   0.1130 / 0.1084
+  LLIO-Net + RF               0.0540 / 0.0534   0.0820 / 0.0805   0.1030 / 0.0983
+  ResidualNav-Backbone        0.0575 / 0.0570   0.0708 / 0.0687   0.0890 / 0.0820
+  ResidualNav-Backbone + RF   0.0409 / 0.0402   0.0586 / 0.0562   0.0805 / 0.0733
+  ShuffleNetV2-1D             0.0543 / 0.0536   0.0666 / 0.0640   0.0882 / 0.0801
+  ShuffleNetV2-1D + RF        0.0403 / 0.0393   0.0572 / 0.0543   0.0810 / 0.0726
+  MobileNetV2-1D              0.0525 / 0.0518   0.0634 / 0.0609   0.0861 / 0.0787
+  MobileNetV2-1D + RF         0.0386 / 0.0377   0.0546 / 0.0519   0.0789 / 0.0711
+  RoNIN-ResNet                0.0515 / 0.0508   0.0621 / 0.0596   0.0820 / 0.0740
+
+Self-check: per-sequence stream MSE vs the pipeline losses.csv `avg` (same sequences)
+  variant                         mine   pipeline  max |diff|
+  LightTCN-1D                 0.033219   0.033219    6.22e-07
+  LightTCN-1D + RF            0.033270   0.033270    7.38e-07
+  TinyCNN-1D                  0.026515   0.026515    6.01e-07
+  TinyCNN-1D + RF             0.024062   0.024062    6.86e-07
+  LLIO-Net                    0.036511   0.036511    5.55e-07
+  LLIO-Net + RF               0.033678   0.033678    6.90e-07
+  ResidualNav-Backbone        0.023744   0.023744    8.14e-07
+  ResidualNav-Backbone + RF   0.021125   0.021266    9.43e-04   <-- MISMATCH: check checkpoint / RF / data
+  ShuffleNetV2-1D             0.021948   0.021948    6.68e-07
+  ShuffleNetV2-1D + RF        0.019957   0.019957    5.82e-07
+  MobileNetV2-1D              0.021353   0.021353    1.39e-06
+  MobileNetV2-1D + RF         0.019634   0.019634    1.21e-06
+  RoNIN-ResNet                0.020175   0.020175    5.49e-07
+
+wrote output/step_position_test/seen

@@ -1,0 +1,446 @@
+{
+ "split": "seen",
+ "sequences_used": [
+  "a001_2",
+  "a003_3",
+  "a004_3",
+  "a005_3",
+  "a009_1",
+  "a010_2",
+  "a011_2",
+  "a012_2",
+  "a013_2",
+  "a014_2",
+  "a016_1",
+  "a017_2",
+  "a020_2",
+  "a021_2",
+  "a022_2",
+  "a023_1",
+  "a025_2",
+  "a026_2",
+  "a027_2",
+  "a030_3",
+  "a031_2",
+  "a033_2",
+  "a035_3",
+  "a036_2",
+  "a037_1",
+  "a038_2",
+  "a044_2",
+  "a046_2",
+  "a047_2",
+  "a000_7",
+  "a000_11",
+  "a059_2"
+ ],
+ "sequences_skipped": [],
+ "n_sequences": 32,
+ "duration_min": {
+  "mean": 9.250145833583042,
+  "min": 4.272750000093265,
+  "max": 12.569833331321266
+ },
+ "models": [
+  {
+   "label": "LightTCN-1D",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_lighttcn/checkpoints/lighttcn_checkpoint_42.pt",
+   "params": 79628
+  },
+  {
+   "label": "LightTCN-1D + RF",
+   "rf": "shared",
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_lighttcn/checkpoints/lighttcn_checkpoint_42.pt",
+   "params": 79628
+  },
+  {
+   "label": "TinyCNN-1D",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_tinycnn/checkpoints/tinycnn_checkpoint_83.pt",
+   "params": 116146
+  },
+  {
+   "label": "TinyCNN-1D + RF",
+   "rf": "shared",
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_tinycnn/checkpoints/tinycnn_checkpoint_83.pt",
+   "params": 116146
+  },
+  {
+   "label": "LLIO-Net",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_llio128/checkpoints/checkpoint_99.pt",
+   "params": 489570
+  },
+  {
+   "label": "LLIO-Net + RF",
+   "rf": "shared",
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_llio128/checkpoints/checkpoint_99.pt",
+   "params": 489570
+  },
+  {
+   "label": "ResidualNav-Backbone",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/yolo26_eff_adam_v1/checkpoints/checkpoint_59.pt",
+   "params": 598530
+  },
+  {
+   "label": "ResidualNav-Backbone + RF",
+   "rf": "own",
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/yolo26_eff_adam_v1/checkpoints/checkpoint_59.pt",
+   "params": 598530
+  },
+  {
+   "label": "ShuffleNetV2-1D",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_shufflenetv2/checkpoints/shufflenet_checkpoint_63.pt",
+   "params": 854618
+  },
+  {
+   "label": "ShuffleNetV2-1D + RF",
+   "rf": "shared",
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_shufflenetv2/checkpoints/shufflenet_checkpoint_63.pt",
+   "params": 854618
+  },
+  {
+   "label": "MobileNetV2-1D",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_mobilenetv2_e100/checkpoints/checkpoint_48.pt",
+   "params": 2642562
+  },
+  {
+   "label": "MobileNetV2-1D + RF",
+   "rf": "shared",
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/train_mobilenetv2_e100/checkpoints/checkpoint_48.pt",
+   "params": 2642562
+  },
+  {
+   "label": "RoNIN-ResNet",
+   "rf": null,
+   "checkpoint": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/ronin_resnet/checkpoint_gsn_latest.pt",
+   "params": 4634882
+  }
+ ],
+ "rf": {
+  "own": {
+   "path": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/stage2_models_yolo26_eff/A_rf_corrector.joblib",
+   "alpha": 1.25,
+   "clip": 0.25
+  },
+  "shared": {
+   "path": "/mnt/data/jaitej/Yolov26_experiments_raspberryPi/ronin_yolov26/output/rf_yolo26/rf_corrector.joblib",
+   "alpha": 1.0,
+   "clip": 0.75
+  }
+ },
+ "ate": {
+  "LightTCN-1D": 5.608188144152404,
+  "LightTCN-1D + RF": 5.782285650783242,
+  "TinyCNN-1D": 4.778261636831757,
+  "TinyCNN-1D + RF": 4.768913438924227,
+  "LLIO-Net": 5.348253391511898,
+  "LLIO-Net + RF": 5.163515061886265,
+  "ResidualNav-Backbone": 4.164912343773265,
+  "ResidualNav-Backbone + RF": 3.584791905996908,
+  "ShuffleNetV2-1D": 3.9425117080788246,
+  "ShuffleNetV2-1D + RF": 3.9047537373397843,
+  "MobileNetV2-1D": 3.9704733468699644,
+  "MobileNetV2-1D + RF": 3.800883851447345,
+  "RoNIN-ResNet": 3.711411488888372
+ },
+ "rte_1min": {
+  "LightTCN-1D": 3.390875668521267,
+  "LightTCN-1D + RF": 3.44408536462776,
+  "TinyCNN-1D": 3.1977499681352883,
+  "TinyCNN-1D + RF": 2.7938556738846883,
+  "LLIO-Net": 3.9877981319912386,
+  "LLIO-Net + RF": 3.6209916984192,
+  "ResidualNav-Backbone": 3.148768529000917,
+  "ResidualNav-Backbone + RF": 2.6081251195516955,
+  "ShuffleNetV2-1D": 2.806094094581025,
+  "ShuffleNetV2-1D + RF": 2.424795667591753,
+  "MobileNetV2-1D": 2.770739021568665,
+  "MobileNetV2-1D + RF": 2.426091387026121,
+  "RoNIN-ResNet": 2.76144195437585
+ },
+ "rte_long": {
+  "LightTCN-1D": {
+   "2min": 4.513672800701507,
+   "5min": 6.32413813993358
+  },
+  "LightTCN-1D + RF": {
+   "2min": 4.61739401284208,
+   "5min": 6.478425645340471
+  },
+  "TinyCNN-1D": {
+   "2min": 4.125036594999624,
+   "5min": 5.235451945766231
+  },
+  "TinyCNN-1D + RF": {
+   "2min": 3.736104611301231,
+   "5min": 5.103776861115581
+  },
+  "LLIO-Net": {
+   "2min": 5.010291952282901,
+   "5min": 6.474663508977218
+  },
+  "LLIO-Net + RF": {
+   "2min": 4.691881272427991,
+   "5min": 6.276000722674917
+  },
+  "ResidualNav-Backbone": {
+   "2min": 3.9424753288066396,
+   "5min": 4.782451424828212
+  },
+  "ResidualNav-Backbone + RF": {
+   "2min": 3.2764548936087134,
+   "5min": 3.9212782799869648
+  },
+  "ShuffleNetV2-1D": {
+   "2min": 3.56900554081349,
+   "5min": 4.478772638517251
+  },
+  "ShuffleNetV2-1D + RF": {
+   "2min": 3.2221706378776718,
+   "5min": 4.255895431314375
+  },
+  "MobileNetV2-1D": {
+   "2min": 3.526200251463161,
+   "5min": 4.456454900108941
+  },
+  "MobileNetV2-1D + RF": {
+   "2min": 3.202859331332201,
+   "5min": 4.289854793360604
+  },
+  "RoNIN-ResNet": {
+   "2min": 3.494525799458857,
+   "5min": 4.1230561164670325
+  }
+ },
+ "e_at": {
+  "LightTCN-1D": {
+   "60s": 3.977342346530491,
+   "120s": 5.590363408846603,
+   "300s": 6.603963230468003
+  },
+  "LightTCN-1D + RF": {
+   "60s": 4.659646615382603,
+   "120s": 6.05403428001399,
+   "300s": 6.8570329695513585
+  },
+  "TinyCNN-1D": {
+   "60s": 3.392630892192816,
+   "120s": 4.399751196991271,
+   "300s": 5.782780794133846
+  },
+  "TinyCNN-1D + RF": {
+   "60s": 3.1805989190202255,
+   "120s": 4.187124276805449,
+   "300s": 6.002942323481454
+  },
+  "LLIO-Net": {
+   "60s": 4.439344363454159,
+   "120s": 4.877558023157476,
+   "300s": 7.495113911702015
+  },
+  "LLIO-Net + RF": {
+   "60s": 3.8778205896151343,
+   "120s": 4.585637599692722,
+   "300s": 7.20314588505478
+  },
+  "ResidualNav-Backbone": {
+   "60s": 3.3796428805706578,
+   "120s": 4.187717421915027,
+   "300s": 4.935938651051979
+  },
+  "ResidualNav-Backbone + RF": {
+   "60s": 2.730378795599817,
+   "120s": 3.7568465903075112,
+   "300s": 4.514861674865368
+  },
+  "ShuffleNetV2-1D": {
+   "60s": 2.8968827306170652,
+   "120s": 3.892859595804665,
+   "300s": 4.773344330655522
+  },
+  "ShuffleNetV2-1D + RF": {
+   "60s": 2.6644947850273524,
+   "120s": 3.7572453280673974,
+   "300s": 4.785632739328969
+  },
+  "MobileNetV2-1D": {
+   "60s": 2.991301191844588,
+   "120s": 3.7603945828051506,
+   "300s": 4.759445499216166
+  },
+  "MobileNetV2-1D + RF": {
+   "60s": 2.7159039037533628,
+   "120s": 3.3566701070471123,
+   "300s": 4.555858323252184
+  },
+  "RoNIN-ResNet": {
+   "60s": 2.754242692949759,
+   "120s": 3.5874374011566554,
+   "300s": 4.643422845172018
+  }
+ },
+ "pct_at": {
+  "LightTCN-1D": {
+   "60s": 13.02271096151447,
+   "120s": 6.586318604015464,
+   "300s": 3.1769191077234313
+  },
+  "LightTCN-1D + RF": {
+   "60s": 14.295150673785038,
+   "120s": 7.141921009054348,
+   "300s": 3.2023092282067456
+  },
+  "TinyCNN-1D": {
+   "60s": 9.87043394474366,
+   "120s": 5.115611847649857,
+   "300s": 2.668513183327149
+  },
+  "TinyCNN-1D + RF": {
+   "60s": 9.080052916499175,
+   "120s": 4.867677573912588,
+   "300s": 2.6877020287129207
+  },
+  "LLIO-Net": {
+   "60s": 13.091012760168578,
+   "120s": 5.743594529765215,
+   "300s": 3.2862482533537127
+  },
+  "LLIO-Net + RF": {
+   "60s": 11.774339593192373,
+   "120s": 5.394051668779307,
+   "300s": 3.1323908611762166
+  },
+  "ResidualNav-Backbone": {
+   "60s": 9.856460436244038,
+   "120s": 4.902395943968443,
+   "300s": 2.2043336285278192
+  },
+  "ResidualNav-Backbone + RF": {
+   "60s": 8.091968923731478,
+   "120s": 4.389050224359661,
+   "300s": 2.035790336367661
+  },
+  "ShuffleNetV2-1D": {
+   "60s": 8.899291725248194,
+   "120s": 4.547214573962685,
+   "300s": 2.114595219497346
+  },
+  "ShuffleNetV2-1D + RF": {
+   "60s": 7.994093394663272,
+   "120s": 4.3156842449047055,
+   "300s": 2.0522615365470442
+  },
+  "MobileNetV2-1D": {
+   "60s": 9.20847330058509,
+   "120s": 4.313431645625504,
+   "300s": 2.0719589766607225
+  },
+  "MobileNetV2-1D + RF": {
+   "60s": 8.067028670748256,
+   "120s": 3.8105342307859704,
+   "300s": 1.9357938543873685
+  },
+  "RoNIN-ResNet": {
+   "60s": 8.17177724540809,
+   "120s": 4.305842487901524,
+   "300s": 2.1686140946341337
+  }
+ },
+ "drift_rate_m_per_min": {
+  "LightTCN-1D": 1.385827190142071,
+  "LightTCN-1D + RF": 1.4382723129429398,
+  "TinyCNN-1D": 1.2498069810366013,
+  "TinyCNN-1D + RF": 1.2534610325313806,
+  "LLIO-Net": 1.3037707031251105,
+  "LLIO-Net + RF": 1.280772808345075,
+  "ResidualNav-Backbone": 1.0049075988442062,
+  "ResidualNav-Backbone + RF": 0.8540709507074085,
+  "ShuffleNetV2-1D": 1.0102445855235425,
+  "ShuffleNetV2-1D + RF": 1.0186778857738479,
+  "MobileNetV2-1D": 0.983680278874724,
+  "MobileNetV2-1D + RF": 0.9442326577655499,
+  "RoNIN-ResNet": 0.9401260680763333
+ },
+ "wilcoxon_p": {
+  "LightTCN-1D": {
+   "ate": 4.397472366690636e-05,
+   "rte_1min": 6.905756890773773e-07,
+   "drift_rate": 4.890747368335724e-05
+  },
+  "LightTCN-1D + RF": {
+   "ate": 6.794929504394531e-06,
+   "rte_1min": 2.0815059542655945e-07,
+   "drift_rate": 1.6032252460718155e-05
+  },
+  "TinyCNN-1D": {
+   "ate": 0.00021386053413152695,
+   "rte_1min": 2.312939614057541e-06,
+   "drift_rate": 0.00028040027245879173
+  },
+  "TinyCNN-1D + RF": {
+   "ate": 3.949552774429321e-05,
+   "rte_1min": 0.02797716623172164,
+   "drift_rate": 2.2688880562782288e-05
+  },
+  "LLIO-Net": {
+   "ate": 1.2635253369808197e-05,
+   "rte_1min": 4.6566128730773926e-09,
+   "drift_rate": 3.949552774429321e-05
+  },
+  "LLIO-Net + RF": {
+   "ate": 0.00019507110118865967,
+   "rte_1min": 2.4959444999694824e-07,
+   "drift_rate": 0.00012157298624515533
+  },
+  "ResidualNav-Backbone": {
+   "ate": 2.2688880562782288e-05,
+   "rte_1min": 1.3969838619232178e-09,
+   "drift_rate": 0.0005578021518886089
+  },
+  "ShuffleNetV2-1D": {
+   "ate": 0.09081820072606206,
+   "rte_1min": 0.223978775087744,
+   "drift_rate": 0.03248823946341872
+  },
+  "ShuffleNetV2-1D + RF": {
+   "ate": 0.2618452035821974,
+   "rte_1min": 0.005712004844099283,
+   "drift_rate": 0.08032503305003047
+  },
+  "MobileNetV2-1D": {
+   "ate": 0.05208174558356404,
+   "rte_1min": 0.4429181278683245,
+   "drift_rate": 0.021623995155096054
+  },
+  "MobileNetV2-1D + RF": {
+   "ate": 0.2099543111398816,
+   "rte_1min": 0.02941882098093629,
+   "drift_rate": 0.03942684410139918
+  },
+  "RoNIN-ResNet": {
+   "ate": 0.31266863038763404,
+   "rte_1min": 0.5483431480824947,
+   "drift_rate": 0.10643770126625896
+  }
+ },
+ "self_check_max_abs_diff": {
+  "LightTCN-1D": 5.133402556367628e-07,
+  "LightTCN-1D + RF": 2.550148850311018e-06,
+  "TinyCNN-1D": 3.609146474570224e-06,
+  "TinyCNN-1D + RF": 4.906263882631379e-05,
+  "LLIO-Net": 5.175198167606254e-05,
+  "LLIO-Net + RF": 6.952885859590197e-05,
+  "ResidualNav-Backbone": 8.524134331899802e-05,
+  "ResidualNav-Backbone + RF": 0.2796003363542434,
+  "ShuffleNetV2-1D": 6.5174051560035196e-06,
+  "ShuffleNetV2-1D + RF": 0.00011058508025296732,
+  "MobileNetV2-1D": 0.000526089160133747,
+  "MobileNetV2-1D + RF": 0.0004916211007510718,
+  "RoNIN-ResNet": 1.4862288662875756e-05
+ }
+}
